@@ -1,0 +1,19 @@
+# Virtual environment
+venv1/
+
+# Screenshots
+screenshots/
+
+# Pytest cache
+.pytest_cache/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
